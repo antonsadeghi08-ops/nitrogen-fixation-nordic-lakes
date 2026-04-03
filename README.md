@@ -44,7 +44,7 @@ The goal of this project is to explore **functional redundancy of nitrogen fixat
 The **primary metagenomic analysis** (assembly, binning, annotation, etc.) was not performed in this repository.
 
 It was carried out using:
-- **SqueezeMeta** (developed by the :contentReference[oaicite:0]{index=0} group)
+- **SqueezeMeta** (developed by jtamames)
 
 This repository focuses on:
 - downstream data handling  
